@@ -1,0 +1,20 @@
+{"timestamp": "2026-11-14T08:35:34.735312+00:00", "event": "run_started", "run_id": "336a81cb", "user_message": "Where is my order ORD-1042?"}
+{"timestamp": "2026-11-14T08:35:34.737312+00:00", "event": "agent_step", "run_id": "336a81cb", "step": 1, "max_steps": 5, "planned_tool": "get_order_status"}
+{"timestamp": "2026-11-14T08:35:34.738302+00:00", "event": "tool_attempt", "run_id": "336a81cb", "tool": "get_order_status", "attempt": 1, "max_attempts": 3, "arguments": {"order_id": "ORD-1042", "customer_verified": true}}
+{"timestamp": "2026-11-14T08:35:34.738302+00:00", "event": "tool_success", "run_id": "336a81cb", "tool": "get_order_status", "attempt": 1, "result": {"order_id": "ORD-1042", "status": "Shipped", "estimated_delivery": "Tomorrow"}}
+{"timestamp": "2026-11-14T08:35:34.742257+00:00", "event": "run_finished", "run_id": "336a81cb", "status": "success", "steps_used": 1, "planned_actions": 1}
+{"timestamp": "2026-11-14T08:35:48.683081+00:00", "event": "run_started", "run_id": "2f826493", "user_message": "Where is my order ORD-1042?"}
+{"timestamp": "2026-11-14T08:35:48.684089+00:00", "event": "agent_step", "run_id": "2f826493", "step": 1, "max_steps": 7, "planned_tool": "get_order_status"}
+{"timestamp": "2026-11-14T08:35:48.684089+00:00", "event": "tool_attempt", "run_id": "2f826493", "tool": "get_order_status", "attempt": 1, "max_attempts": 3, "arguments": {"order_id": "ORD-1042", "customer_verified": true}}
+{"timestamp": "2026-11-14T08:35:48.685049+00:00", "event": "tool_success", "run_id": "2f826493", "tool": "get_order_status", "attempt": 1, "result": {"order_id": "ORD-1042", "status": "Shipped", "estimated_delivery": "Tomorrow"}}
+{"timestamp": "2026-11-14T08:35:48.686053+00:00", "event": "run_finished", "run_id": "2f826493", "status": "success", "steps_used": 1, "planned_actions": 1}
+{"timestamp": "2026-11-14T08:35:50.769684+00:00", "event": "run_started", "run_id": "7c875790", "user_message": "Where is my order ORD-1042?"}
+{"timestamp": "2026-11-14T08:35:50.770730+00:00", "event": "agent_step", "run_id": "7c875790", "step": 1, "max_steps": 7, "planned_tool": "get_order_status"}
+{"timestamp": "2026-11-14T08:35:50.771717+00:00", "event": "tool_attempt", "run_id": "7c875790", "tool": "get_order_status", "attempt": 1, "max_attempts": 3, "arguments": {"order_id": "ORD-1042", "customer_verified": true}}
+{"timestamp": "2026-11-14T08:35:50.772719+00:00", "event": "tool_success", "run_id": "7c875790", "tool": "get_order_status", "attempt": 1, "result": {"order_id": "ORD-1042", "status": "Shipped", "estimated_delivery": "Tomorrow"}}
+{"timestamp": "2026-11-14T08:35:50.773724+00:00", "event": "run_finished", "run_id": "7c875790", "status": "success", "steps_used": 1, "planned_actions": 1}
+{"timestamp": "2026-11-14T08:35:54.615331+00:00", "event": "run_started", "run_id": "e98d881b", "user_message": "Can you explain the delivery policy?"}
+{"timestamp": "2026-11-14T08:35:54.617339+00:00", "event": "agent_step", "run_id": "e98d881b", "step": 1, "max_steps": 7, "planned_tool": "search_faq"}
+{"timestamp": "2026-11-14T08:35:54.619330+00:00", "event": "tool_attempt", "run_id": "e98d881b", "tool": "search_faq", "attempt": 1, "max_attempts": 3, "arguments": {"query": "Can you explain the delivery policy?"}}
+{"timestamp": "2026-11-14T08:35:54.619330+00:00", "event": "tool_success", "run_id": "e98d881b", "tool": "search_faq", "attempt": 1, "result": {"topic": "delivery", "answer": "Delivery estimates are shown in the order details."}}
+{"timestamp": "2026-11-14T08:35:54.620330+00:00", "event": "run_finished", "run_id": "e98d881b", "status": "success", "steps_used": 1, "planned_actions": 1}

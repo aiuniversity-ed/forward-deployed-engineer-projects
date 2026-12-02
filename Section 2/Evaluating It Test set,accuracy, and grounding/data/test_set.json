@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Q1",
+    "question": "Who can access Finance documents?",
+    "expected_source": "document_access_policy.txt",
+    "expected_source_ref": "S1",
+    "answerable": true,
+    "required_concepts": ["Finance employees", "authorised managers"],
+    "gold_answer": "Finance documents are restricted to Finance employees and authorised managers.",
+    "inject_unsupported": false
+  },
+  {
+    "id": "Q2",
+    "question": "What happens when a service request has missing information?",
+    "expected_source": "operations_workflow.txt",
+    "expected_source_ref": "S1",
+    "answerable": true,
+    "required_concepts": ["returned to the sender"],
+    "gold_answer": "Requests with missing information are returned to the sender.",
+    "inject_unsupported": true
+  },
+  {
+    "id": "Q3",
+    "question": "How often should important policy documents be reviewed?",
+    "expected_source": "document_access_policy.txt",
+    "expected_source_ref": "S1",
+    "answerable": true,
+    "required_concepts": ["every six months"],
+    "gold_answer": "Document owners should review important policy documents every six months.",
+    "inject_unsupported": false
+  },
+  {
+    "id": "Q4",
+    "question": "What should the assistant do if the documents do not answer a question?",
+    "expected_source": "knowledge_base.txt",
+    "expected_source_ref": "S1",
+    "answerable": true,
+    "required_concepts": ["information was not found"],
+    "gold_answer": "If the available material does not answer the question, the assistant should say that the information was not found.",
+    "inject_unsupported": false
+  },
+  {
+    "id": "Q5",
+    "question": "Who reviews unusual or high-impact operations requests?",
+    "expected_source": "operations_workflow.txt",
+    "expected_source_ref": "S1",
+    "answerable": true,
+    "required_concepts": ["team lead"],
+    "gold_answer": "Unusual or high-impact requests are reviewed by a team lead.",
+    "inject_unsupported": false
+  },
+  {
+    "id": "Q6",
+    "question": "What is the company's approved cloud provider?",
+    "expected_source": "None",
+    "expected_source_ref": "",
+    "answerable": false,
+    "required_concepts": [],
+    "gold_answer": "",
+    "inject_unsupported": false
+  }
+]

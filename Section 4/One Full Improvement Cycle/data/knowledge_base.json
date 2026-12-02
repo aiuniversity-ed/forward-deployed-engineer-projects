@@ -1,0 +1,46 @@
+[
+  {
+    "doc_id": "password_reset",
+    "text": "To reset your password, open Account Settings, choose Security, and select Reset Password. Follow the link sent to your registered email."
+  },
+  {
+    "doc_id": "login_troubleshooting",
+    "text": "If you cannot log in, confirm your email, check caps lock, and use the password reset flow. Contact support if the account remains locked."
+  },
+  {
+    "doc_id": "profile_settings",
+    "text": "Update your email address in Account Settings under Profile. Confirm the new address using the verification email."
+  },
+  {
+    "doc_id": "refund_policy",
+    "text": "Refunds are available for eligible orders within 30 days of delivery. Start a return from Orders and select Request Refund."
+  },
+  {
+    "doc_id": "refund_timeline",
+    "text": "Approved refunds are usually returned to the original payment method within 5 to 7 business days after processing."
+  },
+  {
+    "doc_id": "order_cancellation",
+    "text": "Orders can be cancelled from Orders before they enter the shipping process. Select the order and choose Cancel Order."
+  },
+  {
+    "doc_id": "address_change",
+    "text": "Delivery addresses can be changed before an order is packed. Open Orders, select the order, and choose Edit Address."
+  },
+  {
+    "doc_id": "order_modification",
+    "text": "Size changes may be requested before packing. Open Orders and contact support if the Edit Order option is unavailable."
+  },
+  {
+    "doc_id": "shipping_tracking",
+    "text": "Track a package from Orders using the tracking link. Tracking updates appear after the carrier scans the parcel."
+  },
+  {
+    "doc_id": "shipping_delays",
+    "text": "Delivery can be delayed by weather, carrier volume, or address issues. Check the tracking page for the latest carrier update."
+  },
+  {
+    "doc_id": "shipping_costs",
+    "text": "Shipping charges are shown at checkout before payment. The amount depends on delivery speed and destination."
+  }
+]

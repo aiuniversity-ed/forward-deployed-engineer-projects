@@ -1,0 +1,74 @@
+[
+  {
+    "id": "Q01",
+    "query": "How do I reset my password?",
+    "query_type": "account_access",
+    "expected_doc": "password_reset"
+  },
+  {
+    "id": "Q02",
+    "query": "I cannot log in after changing my password.",
+    "query_type": "account_access",
+    "expected_doc": "login_troubleshooting"
+  },
+  {
+    "id": "Q03",
+    "query": "Where can I update my email address?",
+    "query_type": "account_access",
+    "expected_doc": "profile_settings"
+  },
+  {
+    "id": "Q04",
+    "query": "Can I get a refund for an order?",
+    "query_type": "refunds",
+    "expected_doc": "refund_policy"
+  },
+  {
+    "id": "Q05",
+    "query": "How long does a refund take?",
+    "query_type": "refunds",
+    "expected_doc": "refund_timeline"
+  },
+  {
+    "id": "Q06",
+    "query": "My refund has not arrived yet.",
+    "query_type": "refunds",
+    "expected_doc": "refund_timeline"
+  },
+  {
+    "id": "Q07",
+    "query": "How do I cancel an order?",
+    "query_type": "order_changes",
+    "expected_doc": "order_cancellation"
+  },
+  {
+    "id": "Q08",
+    "query": "Can I change the delivery address?",
+    "query_type": "order_changes",
+    "expected_doc": "address_change"
+  },
+  {
+    "id": "Q09",
+    "query": "Can I change the size after placing an order?",
+    "query_type": "order_changes",
+    "expected_doc": "order_modification"
+  },
+  {
+    "id": "Q10",
+    "query": "Where is my package?",
+    "query_type": "shipping",
+    "expected_doc": "shipping_tracking"
+  },
+  {
+    "id": "Q11",
+    "query": "Why is my delivery late?",
+    "query_type": "shipping",
+    "expected_doc": "shipping_delays"
+  },
+  {
+    "id": "Q12",
+    "query": "What are the delivery charges?",
+    "query_type": "shipping",
+    "expected_doc": "shipping_costs"
+  }
+]

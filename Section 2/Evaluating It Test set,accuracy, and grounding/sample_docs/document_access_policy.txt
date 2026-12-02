@@ -1,0 +1,7 @@
+DOCUMENT ACCESS POLICY
+
+Employees may access internal documents according to their team role. Finance documents are restricted to Finance employees and authorised managers. Human Resources documents are restricted to HR employees and approved HR leadership.
+
+Users should not share confidential documents outside approved company systems. Access requests must be reviewed by the document owner. If a user cannot access a document, the assistant should explain that access is restricted and direct the user to the document owner. The assistant must not reveal the contents of restricted documents.
+
+Document owners should review important policy documents every six months. Outdated copies should be archived so employees can identify the current approved version.

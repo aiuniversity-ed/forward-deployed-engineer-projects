@@ -1,0 +1,7 @@
+INTERNAL KNOWLEDGE BASE GUIDANCE
+
+Approved knowledge articles contain procedures, troubleshooting steps, and frequently asked questions. Each article has an owner, a last-reviewed date, and an approval status.
+
+When answering a question, use approved and current articles where possible. If multiple articles disagree, prefer the most recently reviewed approved article and flag the conflict for a human reviewer.
+
+A good answer should include the article title or source reference. If the available material does not answer the question, say that the information was not found rather than inventing an answer.

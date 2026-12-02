@@ -1,0 +1,27 @@
+CASES = [
+ {"id":"Q01","query":"How do I reset my password?","query_type":"account_access","expected_doc":"password_reset"},
+ {"id":"Q02","query":"I cannot log in after changing my password.","query_type":"account_access","expected_doc":"login_troubleshooting"},
+ {"id":"Q03","query":"Where can I update my email address?","query_type":"account_access","expected_doc":"profile_settings"},
+ {"id":"Q04","query":"Can I get a refund for an order?","query_type":"refunds","expected_doc":"refund_policy"},
+ {"id":"Q05","query":"How long does a refund take?","query_type":"refunds","expected_doc":"refund_timeline"},
+ {"id":"Q06","query":"My refund has not arrived yet.","query_type":"refunds","expected_doc":"refund_timeline"},
+ {"id":"Q07","query":"How do I cancel an order?","query_type":"order_changes","expected_doc":"order_cancellation"},
+ {"id":"Q08","query":"Can I change the delivery address?","query_type":"order_changes","expected_doc":"address_change"},
+ {"id":"Q09","query":"Can I change the size after placing an order?","query_type":"order_changes","expected_doc":"order_modification"},
+ {"id":"Q10","query":"Where is my package?","query_type":"shipping","expected_doc":"shipping_tracking"},
+ {"id":"Q11","query":"Why is my delivery late?","query_type":"shipping","expected_doc":"shipping_delays"},
+ {"id":"Q12","query":"What are the delivery charges?","query_type":"shipping","expected_doc":"shipping_costs"},
+]
+DOCUMENTS = {
+ "password_reset":"To reset your password, open Account Settings, choose Security, and select Reset Password. Follow the link sent to your registered email.",
+ "login_troubleshooting":"If you cannot log in, confirm your email, check caps lock, and use the password reset flow. Contact support if the account remains locked.",
+ "profile_settings":"Update your email address in Account Settings under Profile. Confirm the new address using the verification email.",
+ "refund_policy":"Refunds are available for eligible orders within 30 days of delivery. Start a return from Orders and select Request Refund.",
+ "refund_timeline":"Approved refunds are usually returned to the original payment method within 5 to 7 business days after processing.",
+ "order_cancellation":"Orders can be cancelled from Orders before they enter the shipping process. Select the order and choose Cancel Order.",
+ "address_change":"Delivery addresses can be changed before an order is packed. Open Orders, select the order, and choose Edit Address.",
+ "order_modification":"Size changes may be requested before packing. Open Orders and contact support if the Edit Order option is unavailable.",
+ "shipping_tracking":"Track a package from Orders using the tracking link. Tracking updates appear after the carrier scans the parcel.",
+ "shipping_delays":"Delivery can be delayed by weather, carrier volume, or address issues. Check the tracking page for the latest carrier update.",
+ "shipping_costs":"Shipping charges are shown at checkout before payment. The amount depends on delivery speed and destination.",
+}

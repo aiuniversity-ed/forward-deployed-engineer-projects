@@ -1,0 +1,7 @@
+OPERATIONS DOCUMENT WORKFLOW
+
+The Operations team receives service requests through a shared email inbox. Team members manually open attachments, search for relevant procedures, and copy details into the service management system.
+
+Requests with missing information are returned to the sender. Unusual or high-impact requests are reviewed by a team lead before processing. The team wants to reduce time spent searching for procedures and repeating the same responses.
+
+A useful assistant should retrieve relevant approved procedures and show where the information came from. It should not automatically approve requests or make decisions that belong to a team lead.
